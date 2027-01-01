@@ -4,7 +4,7 @@
 
 KaBooom is a live quiz platform for classrooms, team sessions, events and communities.
 A host runs the game on a shared screen; everyone else joins from their own browser with a
-PIN. No app and no player account needed.
+PIN.
 
 **Links**
 
@@ -21,5 +21,4 @@ The app's source code is private; this organization hosts public brand and commu
 ### Türkçe
 
 KaBooom canlı bir quiz platformudur. Host oyunu ortak bir ekranda yönetir; oyuncular kendi
-tarayıcılarından PIN ile katılır. Uygulama kurmak ya da oyuncu hesabı açmak gerekmez.
-Şu an davetli beta dönemindeyiz: [kabooom.live/tr](https://kabooom.live/tr)
+tarayıcılarından PIN ile katılır. Şu an davetli beta dönemindeyiz: [kabooom.live/tr](https://kabooom.live/tr)
