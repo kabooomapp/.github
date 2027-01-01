@@ -8,7 +8,13 @@ Live multiplayer quizzes for classrooms, team sessions, events and communities.
 
 **Invitation-only beta.** Paid plans and checkout are not available yet. The app source code is private.
 
-→ [kabooom.live](https://kabooom.live) · [Features](https://kabooom.live/features) · [Pricing](https://kabooom.live/pricing) · [Trust](https://kabooom.live/trust) · [hello@kabooom.live](mailto:hello@kabooom.live) · [LinkedIn](https://www.linkedin.com/company/kabooom-live) · [Instagram](https://www.instagram.com/kabooom.live/)
+**Links**
+
+- Website: [kabooom.live](https://kabooom.live) · [Türkçe](https://kabooom.live/tr)
+- Features: [kabooom.live/features](https://kabooom.live/features)
+- Beta access and pricing: [kabooom.live/pricing](https://kabooom.live/pricing)
+- Trust and data: [kabooom.live/trust](https://kabooom.live/trust)
+- Contact: [hello@kabooom.live](mailto:hello@kabooom.live)
 
 ### Türkçe
 
